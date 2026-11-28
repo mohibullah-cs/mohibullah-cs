@@ -1,6 +1,6 @@
 # Hi, I'm Mohib Ullah 👋
 
-### Computer Science Student | Backend Developer | AI & Web Designer
+### CS Student | Python Backend Developer | AI & ML | Web Designer
 
 I build practical software applications, AI-powered tools, and responsive websites.
 
